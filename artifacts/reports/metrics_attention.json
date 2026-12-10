@@ -1,0 +1,23 @@
+{
+  "model": "attention",
+  "use_attention": true,
+  "checkpoint": "artifacts/checkpoints/attention.pt",
+  "checkpoint_epoch": 11,
+  "checkpoint_val_loss": 2.908822905476046,
+  "evaluated_at": "2026-12-10T21:51:10.136573+00:00",
+  "num_images": 1000,
+  "beam_size": 3,
+  "bleu": {
+    "bleu1": 0.6396,
+    "bleu2": 0.4625,
+    "bleu3": 0.3262,
+    "bleu4": 0.226
+  },
+  "loss": 2.8578,
+  "perplexity": 17.42,
+  "token_accuracy": 0.3876,
+  "total_params": 6673125,
+  "trainable_params": 6673125,
+  "latency_ms_mean": 30.26,
+  "latency_ms_p95": 41.08
+}

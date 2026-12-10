@@ -1,0 +1,22 @@
+{
+  "models": [
+    {
+      "model": "attention",
+      "bleu1": 0.6396,
+      "bleu4": 0.226,
+      "perplexity": 17.42,
+      "params": 6673125,
+      "latency_ms": 30.26
+    },
+    {
+      "model": "baseline",
+      "bleu1": 0.6325,
+      "bleu4": 0.2225,
+      "perplexity": 16.38,
+      "params": 6147813,
+      "latency_ms": 16.4
+    }
+  ],
+  "delta_bleu4": 0.0035,
+  "delta_perplexity": -1.04
+}

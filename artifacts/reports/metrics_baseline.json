@@ -1,0 +1,23 @@
+{
+  "model": "baseline",
+  "use_attention": false,
+  "checkpoint": "artifacts/checkpoints/baseline.pt",
+  "checkpoint_epoch": 14,
+  "checkpoint_val_loss": 2.840945577522611,
+  "evaluated_at": "2026-12-10T21:51:54.977170+00:00",
+  "num_images": 1000,
+  "beam_size": 3,
+  "bleu": {
+    "bleu1": 0.6325,
+    "bleu2": 0.4553,
+    "bleu3": 0.3208,
+    "bleu4": 0.2225
+  },
+  "loss": 2.7962,
+  "perplexity": 16.38,
+  "token_accuracy": 0.3973,
+  "total_params": 6147813,
+  "trainable_params": 6147813,
+  "latency_ms_mean": 16.4,
+  "latency_ms_p95": 21.92
+}
