@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "captioning"
+version = "0.1.0"
+description = "Image captioning with a CNN encoder, Bahdanau attention, and an LSTM decoder"
+requires-python = ">=3.12"
+dependencies = [
+  "torch>=2.6",
+  "torchvision>=0.21",
+  "numpy>=1.26",
+  "pillow>=10.4",
+  "matplotlib>=3.9",
+  "nltk>=3.9",
+  "streamlit>=1.40",
+  "pandas>=2.2",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3",
+  "pytest-cov>=6.0",
+  "ruff>=0.8",
+  "black>=24.10",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "W"]
+
+[tool.black]
+line-length = 100
+target-version = ["py312"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Data and generated artifacts
+data/
+artifacts/features/
+artifacts/checkpoints/*.pt
+artifacts/reports/*.png
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
