@@ -9,7 +9,7 @@ __pycache__/
 htmlcov/
 
 # Data and generated artifacts
-data/
+/data/
 artifacts/features/
 artifacts/checkpoints/*.pt
 artifacts/reports/*.png
